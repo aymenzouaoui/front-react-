@@ -35,18 +35,25 @@ body {
 .yellow-band-text {
   font-family: 'Bebas Neue', 'Anton', sans-serif;
   color: #044BD9;
-  -webkit-text-stroke: 2px #000;
+  -webkit-text-stroke: 1.5px #000;
   paint-order: stroke fill;
   text-shadow:
-    2px 2px 0 #000,
-    3px 3px 0 rgba(0, 0, 0, 0.5);
+    1px 1px 0 #000,
+    2px 2px 0 rgba(0, 0, 0, 0.5);
   font-weight: 400;
   letter-spacing: 0.02em;
 }
 
 @media (min-width: 640px) {
   .yellow-band-text {
+    -webkit-text-stroke-width: 2px;
+  }
+}
+
+@media (min-width: 768px) {
+  .yellow-band-text {
     -webkit-text-stroke-width: 2.5px;
+    text-shadow: 2px 2px 0 #000, 3px 3px 0 rgba(0, 0, 0, 0.5);
   }
 }
 
